@@ -2,7 +2,7 @@
 <h1 align="center">Mod Sorter<br>
 	<a href="https://github.com/awyvrix/ModSorter"><img src="https://img.shields.io/github/stars/awyvrix/ModSorter?label=Stars&style=flat&logo=github" alt="Github"></a>
 	<a href="https://discord.gg/J7kmrDWhsH"><img src="https://img.shields.io/discord/1100722019491917834?color=5865F2&label=Discord&style=flat" alt="Discord"></a>
-	<a href="https://www.curseforge.com/minecraft/mc-mods/modsorter"><img src="https://img.shields.io/curseforge/dt/modsorter?logo=curseforge&label=&suffix=%20&style=flat&color=242629&labelColor=F16436&logoColor=1C1C1C" alt="CurseForge"></a>
+	<a href="https://www.curseforge.com/minecraft/mc-mods/modsorter"><img src="https://img.shields.io/curseforge/dt/1823753?logo=curseforge&label=&suffix=%20&style=flat&color=242629&labelColor=F16436&logoColor=1C1C1C" alt="CurseForge"></a>
     <a href="https://modrinth.com/mod/modsorter"><img src="https://img.shields.io/modrinth/dt/modsorter?logo=modrinth&label=&suffix=%20&style=flat&color=242629&labelColor=5CA424&logoColor=1C1C1C" alt="Modrinth"></a>
     <br><br>
 </h1>
