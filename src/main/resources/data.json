@@ -2,6 +2,8 @@
   "formatVersion": 1,
   "databaseVersion": 5,
   "mods": {
+    "async": {"path": "server/performance"},
+    "c2me": {"path": "server/performance"},
     "codechickenlib": {"path": "client-server/lib"},
     "prickle": {"path": "client-server/lib"},
     "reforged": {"path": "client-server/rpg"},
@@ -145,6 +147,7 @@
     "everycomp": {"path": "client-server/decoration"},
     "exposure": {"path": "client-server/misc"},
     "fancymenu": {"path": "client/ui"},
+    "dripplyloadingscreen": {"path": "client/ui"},
     "farmersrespite": {"path": "client-server/food"},
     "foundation": {"path": "client-server/food"},
     "fastasyncworldsave": {"path": "server/performance"},
@@ -210,6 +213,7 @@
     "sophisticatedbackpacks": {"path": "client-server/storage"},
     "sophisticatedcore": {"path": "client-server/lib"},
     "sophisticatedstorage": {"path": "client-server/storage"},
+    "scalablelux": {"path": "client-server/performance"},
     "spark": {"path": "server/utility"},
     "nochatreports": {"path": "server/no-restrictions"},
     "nochatrestrictions": {"path": "server/no-restrictions"},
@@ -225,6 +229,7 @@
     "twilightforest": {"path": "client-server/rpg"},
     "waystones": {"path": "client-server/utility"},
     "xaerominimap": {"path": "client/ui"},
+    "yalam": {"path": "client/ui"},
     "yungsapi": {"path": "client-server/lib"},
     "yungsbetterdeserttemples": {"path": "client-server/worldgen"},
     "yungsbetterdungeons": {"path": "client-server/worldgen"},
@@ -396,6 +401,7 @@
     "itemphysic": {"path": "client/visual"},
     "durabilitytooltip": {"path": "client/ui"},
     "minihud": {"path": "client/ui"},
+    "melody": {"path": "client/ui"},
     "xaeroplus": {"path": "client/ui"},
     "betterstats": {"path": "client/ui"}  
   }
