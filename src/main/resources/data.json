@@ -239,6 +239,7 @@
     "yungsbetteroceanmonuments": {"path": "client-server/worldgen"},
     "yungsbetterstrongholds": {"path": "client-server/worldgen"},
     "yungsbetterwitchhuts": {"path": "client-server/worldgen"},
+    "genetics": {"path": "client-server/tech/misc"},
 
     "mekanism": {"path": "client-server/tech/mekanism"},
     "mekanismadditions": {"path": "client-server/tech/mekanism"},
