@@ -147,7 +147,7 @@
     "everycomp": {"path": "client-server/decoration"},
     "exposure": {"path": "client-server/misc"},
     "fancymenu": {"path": "client/ui"},
-    "dripplyloadingscreen": {"path": "client/ui"},
+    "drippyloadingscreen": {"path": "client/ui"},
     "farmersrespite": {"path": "client-server/food"},
     "foundation": {"path": "client-server/food"},
     "fastasyncworldsave": {"path": "server/performance"},
